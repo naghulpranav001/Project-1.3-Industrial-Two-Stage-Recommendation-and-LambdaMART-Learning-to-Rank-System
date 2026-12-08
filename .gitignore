@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.jupyter/
+*.pyc
+.env
+
+# Raw datasets
+data/raw/
+
+# Generated processed datasets
+data/processed/
+
+# Temporary files
+*.log
+results/retrieval/user_candidates.csv
