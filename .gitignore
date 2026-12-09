@@ -14,3 +14,9 @@ data/processed/
 # Temporary files
 *.log
 results/retrieval/user_candidates.csv
+
+# Large generated candidate outputs
+results/retrieval/*_candidates.csv
+
+# Generated top-100 recommendation exports
+results/matrix_factorization/*_top100_recommendations.csv
