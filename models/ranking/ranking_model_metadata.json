@@ -1,0 +1,8 @@
+{
+    "feature_count": 26,
+    "training_users": 309,
+    "validation_users": 78,
+    "pointwise_best_iteration": 1,
+    "lambdamart_best_iteration": 11,
+    "best_model": "LambdaMART"
+}

@@ -1,0 +1,35 @@
+{
+    "model":  "LambdaMART",
+    "feature_count":  26,
+    "best_iteration":  11,
+    "validation_metrics":  {
+                               "NDCG@5":  0.202059,
+                               "Recall@5":  0.18163,
+                               "MAP@5":  0.14331,
+                               "NDCG@10":  0.223636,
+                               "Recall@10":  0.25297,
+                               "MAP@10":  0.14649
+                           },
+    "conditional_test_metrics":  {
+                                     "NDCG@5":  0.22770988167464426,
+                                     "Recall@5":  0.13080531127360975,
+                                     "MAP@5":  0.15383241758241759,
+                                     "NDCG@10":  0.24926416838490587,
+                                     "Recall@10":  0.22519503248342204,
+                                     "MAP@10":  0.1459409425451092
+                                 },
+    "end_to_end_metrics":  {
+                               "End-to-End Recall@5":  0.02049443984927856,
+                               "End-to-End Recall@10":  0.03912783751493429
+                           },
+    "evaluation_summary":  {
+                               "eligible_test_users":  1007,
+                               "rankable_test_users":  910,
+                               "users_without_positive_candidates":  97,
+                               "total_test_candidates":  100700,
+                               "rankable_test_candidates":  91000,
+                               "positive_retrieved_candidates":  10356,
+                               "total_held_out_positive_interactions":  43524,
+                               "stage1_recall_at_100":  0.23793768955059277
+                           }
+}
