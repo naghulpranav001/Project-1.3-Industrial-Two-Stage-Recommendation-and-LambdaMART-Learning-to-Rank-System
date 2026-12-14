@@ -1,0 +1,30 @@
+{
+    "experiment": "Hard Negative Mining",
+    "baseline_iterations": 11,
+    "folds_for_oof_scoring": 5,
+    "hard_negatives_per_user": 30,
+    "random_negatives_per_user": 30,
+    "random_seed": 42,
+    "training_users": 309,
+    "validation_users": 78,
+    "metrics": {
+        "Original LambdaMART Baseline": {
+            "NDCG@10": 0.22363567352750144,
+            "MAP@10": 0.14648813763397095,
+            "Recall@10": 0.25296660745484323,
+            "Precision@10": 0.11153846153846156
+        },
+        "Model-Based Hard Negatives": {
+            "NDCG@10": 0.21296126488417158,
+            "MAP@10": 0.13751602564102564,
+            "Recall@10": 0.24805147456936885,
+            "Precision@10": 0.09999999999999999
+        },
+        "Similarity-Based Hard Negatives": {
+            "NDCG@10": 0.23207859916639814,
+            "MAP@10": 0.1425042819834486,
+            "Recall@10": 0.27188725142041437,
+            "Precision@10": 0.11923076923076922
+        }
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "total_test_users": 1209,
+    "warm_start_users": 1009,
+    "cold_start_users": 200,
+    "warm_start_users_with_candidates": 1007,
+    "warm_start_users_without_candidates": 2,
+    "cold_start_users_with_candidates": 0,
+    "cold_start_users_without_candidates": 200,
+    "warm_start_coverage_percentage": 99.8017839444995,
+    "cold_start_coverage_percentage": 0.0
+}

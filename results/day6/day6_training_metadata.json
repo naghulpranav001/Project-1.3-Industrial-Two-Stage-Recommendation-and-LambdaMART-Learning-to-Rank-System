@@ -1,0 +1,31 @@
+{
+    "pointwise_best_iteration": 1,
+    "lambdamart_best_iteration": 27,
+    "training_users": 309,
+    "validation_users": 78,
+    "training_rows": 30900,
+    "validation_rows": 7800,
+    "ranking_features": 24,
+    "lambdamart_best_score": {
+        "ndcg@5": 0.2165402846081311,
+        "ndcg@10": 0.2263389759186317
+    },
+    "ranking_metrics": {
+        "pointwise_lightgbm": {
+            "NDCG@5": 0.08828992172496154,
+            "Recall@5": 0.054703859261139444,
+            "MAP@5": 0.053632478632478636,
+            "NDCG@10": 0.11152294802668407,
+            "Recall@10": 0.12110884645453275,
+            "MAP@10": 0.05093224291140958
+        },
+        "lambdamart": {
+            "NDCG@5": 0.21654028460813116,
+            "Recall@5": 0.2045223525764022,
+            "MAP@5": 0.14653846153846153,
+            "NDCG@10": 0.2263389759186317,
+            "Recall@10": 0.25173845776035003,
+            "MAP@10": 0.14363264821598154
+        }
+    }
+}

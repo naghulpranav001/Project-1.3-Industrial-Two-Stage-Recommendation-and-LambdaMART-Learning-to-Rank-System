@@ -1,0 +1,35 @@
+[
+    {
+        "UserSegment": "Warm-start",
+        "Users": 919,
+        "MeanHistoryInteractions": 239.4341675734494,
+        "NDCG@10": 0.2167711218308149,
+        "MAP@10": 0.12431050413555982,
+        "Recall@10": 0.2024209322282934,
+        "EndToEnd_Recall@10": 0.03840867242407739,
+        "RetrievedTop10Hits": 1481,
+        "AllTestPositives": 38559
+    },
+    {
+        "UserSegment": "Cold-start",
+        "Users": 4,
+        "MeanHistoryInteractions": 2.5,
+        "NDCG@10": 0.22172702160499858,
+        "MAP@10": 0.11507936507936506,
+        "Recall@10": 0.11626984126984126,
+        "EndToEnd_Recall@10": 0.03225806451612903,
+        "RetrievedTop10Hits": 5,
+        "AllTestPositives": 155
+    },
+    {
+        "UserSegment": "Intermediate",
+        "Users": 84,
+        "MeanHistoryInteractions": 10.785714285714286,
+        "NDCG@10": 0.25367542821206507,
+        "MAP@10": 0.1575054496004751,
+        "Recall@10": 0.15015682916784906,
+        "EndToEnd_Recall@10": 0.04095634095634096,
+        "RetrievedTop10Hits": 197,
+        "AllTestPositives": 4810
+    }
+]
